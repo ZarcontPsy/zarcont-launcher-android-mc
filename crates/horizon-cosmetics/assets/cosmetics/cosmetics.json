@@ -1,0 +1,49 @@
+{
+ "cosmetics": [
+  {
+   "id": "crown",
+   "name": "Corona dorada",
+   "slot": "Headwear3D",
+   "anchor_bone": "Head",
+   "model_path": "crown.geo.json",
+   "texture_path": "crown.png",
+   "animation": "bob"
+  },
+  {
+   "id": "wings",
+   "name": "Alas de escarcha",
+   "slot": "Wings",
+   "anchor_bone": "Body",
+   "model_path": "wings.geo.json",
+   "texture_path": "wings.png",
+   "animation": "flap"
+  },
+  {
+   "id": "cape_royal",
+   "name": "Capa real",
+   "slot": "Cape",
+   "anchor_bone": "Body",
+   "model_path": "cape_royal.geo.json",
+   "texture_path": "cape_royal.png",
+   "animation": "sway"
+  },
+  {
+   "id": "aura_gold",
+   "name": "Aura dorada",
+   "slot": "Aura",
+   "anchor_bone": "Body",
+   "model_path": "",
+   "texture_path": "aura_gold.png",
+   "animation": "orbit"
+  },
+  {
+   "id": "aura_frost",
+   "name": "Aura de escarcha",
+   "slot": "Aura",
+   "anchor_bone": "Body",
+   "model_path": "",
+   "texture_path": "aura_frost.png",
+   "animation": "orbit"
+  }
+ ]
+}

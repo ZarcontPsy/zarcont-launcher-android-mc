@@ -1,0 +1,107 @@
+{
+ "layers": [
+  {
+   "id": "base_classic",
+   "slot": "Base",
+   "name": "Piel clásica",
+   "texture_path": "base_classic.png",
+   "model_type": "Default",
+   "default": true
+  },
+  {
+   "id": "base_slim",
+   "slot": "Base",
+   "name": "Piel Slim",
+   "texture_path": "base_slim.png",
+   "model_type": "Slim"
+  },
+  {
+   "id": "trousers_denim",
+   "slot": "Trousers",
+   "name": "Vaqueros azules",
+   "texture_path": "trousers_denim.png",
+   "model_type": "Default",
+   "default": true
+  },
+  {
+   "id": "trousers_cargo",
+   "slot": "Trousers",
+   "name": "Pantalón cargo",
+   "texture_path": "trousers_cargo.png",
+   "model_type": "Default"
+  },
+  {
+   "id": "shoes_boots",
+   "slot": "Shoes",
+   "name": "Botas de cuero",
+   "texture_path": "shoes_boots.png",
+   "model_type": "Default",
+   "default": true
+  },
+  {
+   "id": "shoes_sneakers",
+   "slot": "Shoes",
+   "name": "Zapatillas",
+   "texture_path": "shoes_sneakers.png",
+   "model_type": "Default"
+  },
+  {
+   "id": "top_tunic",
+   "slot": "Top",
+   "name": "Túnica esmeralda",
+   "texture_path": "top_tunic.png",
+   "model_type": "Default",
+   "default": true
+  },
+  {
+   "id": "top_hoodie",
+   "slot": "Top",
+   "name": "Sudadera carmesí",
+   "texture_path": "top_hoodie.png",
+   "model_type": "Default"
+  },
+  {
+   "id": "acc_scarf",
+   "slot": "Accessories",
+   "name": "Bufanda dorada",
+   "texture_path": "acc_scarf.png",
+   "model_type": "Default",
+   "default": true
+  },
+  {
+   "id": "acc_belt",
+   "slot": "Accessories",
+   "name": "Cinturón",
+   "texture_path": "acc_belt.png",
+   "model_type": "Default"
+  },
+  {
+   "id": "acc_gloves",
+   "slot": "Accessories",
+   "name": "Guantes",
+   "texture_path": "acc_gloves.png",
+   "model_type": "Default"
+  },
+  {
+   "id": "headwear_cap",
+   "slot": "Headwear",
+   "name": "Gorra azul",
+   "texture_path": "headwear_cap.png",
+   "model_type": "Default"
+  },
+  {
+   "id": "headwear_hood",
+   "slot": "Headwear",
+   "name": "Capucha",
+   "texture_path": "headwear_hood.png",
+   "model_type": "Default"
+  },
+  {
+   "id": "headwear_flowercrown",
+   "slot": "Headwear",
+   "name": "Corona de flores",
+   "texture_path": "headwear_flowercrown.png",
+   "model_type": "Default"
+  }
+ ]
+}
